@@ -1,0 +1,4 @@
+chats/
+history.json
+chat_backup.py
+__pycache__/
